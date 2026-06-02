@@ -9,9 +9,20 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to take photos.",
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to provide location-based features.",
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to save photos.",
+        "NSPhotoLibraryAddUsageDescription": "This app needs permission to add photos to your library."
+      },
       "supportsTablet": true
     },
     "android": {
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -27,6 +38,8 @@
     },
     "plugins": [
       "expo-router",
+      "expo-camera",
+      "expo-location",
       [
         "expo-splash-screen",
         {
